@@ -24,9 +24,7 @@ I focus on **embedded systems (C/C++)**, **FPGA design (VHDL/Verilog)**, and **h
 ![STMicroelectronics](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
 
 ---
-![Kal's GitHub stats](https://github-readme-stats.vercel.app/api?username=nolimitkal&show_icons=true&theme=dark)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=nolimitkal&layout=compact&theme=dark)
 
 ### 🎯 Focus Areas
 
