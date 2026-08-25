@@ -12,13 +12,21 @@ I focus on **embedded systems (C/C++)**, **FPGA design (VHDL/Verilog)**, and **h
 - **[fpga-asic-portfolio](https://github.com/nolimitkal/fpga-asic-portfolio)** — VHDL/Verilog digital design projects covering combinational and sequential logic, FSMs, memory design, and structural system integration, progressing toward FPGA fundamentals, communication protocols, and hardware implementation.
 ---
 
+
 ### 🛠️ Languages & Tools
 
-**Languages:** C, C++, VHDL, Verilog (learning), Python (scripting/automation)
-**Embedded/FPGA:** STM32, ESP32, Arduino, Xilinx Artix-7, AMD Vivado, 
-**Dev Tools:** GCC, GDB, Make, Git/GitHub (CLI-first workflow via Git Bash), VS Code(PlatformIO), STM32CubeIDE
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![VHDL](https://img.shields.io/badge/VHDL-1e1e1e?style=for-the-badge)
+![Verilog](https://img.shields.io/badge/Verilog-1e1e1e?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![STMicroelectronics](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
 
 ---
+![Kal's GitHub stats](https://github-readme-stats.vercel.app/api?username=nolimitkal&show_icons=true&theme=dark)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=nolimitkal&layout=compact&theme=dark)
 
 ### 🎯 Focus Areas
 
